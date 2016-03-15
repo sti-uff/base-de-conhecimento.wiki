@@ -1,1 +1,1 @@
-Welcome to the treinamento wiki!
+Essa wiki tem como objetivo reunir links importantes para estudo. Todo desenvolvedor da STI deve conhecer pelo menos os principais assuntos aqui expostos.
