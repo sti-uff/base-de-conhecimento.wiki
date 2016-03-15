@@ -10,3 +10,5 @@
 # Links
 
 [The Principles of OOD](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
+
+# Livros e Artigos
