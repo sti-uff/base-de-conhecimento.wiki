@@ -1,6 +1,6 @@
 # Blogs
 
-## Abaixo alguns links de blogs que tratam sobre assuntos relevantes de tecnologia
+## Conteúdo Avançado
 
 [Airbnb](http://nerds.airbnb.com/)
 
