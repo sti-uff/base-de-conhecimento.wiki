@@ -20,3 +20,7 @@
 [Practical Object-Oriented Design in Ruby](http://www.poodr.com/book/)
 
 [The Rails 4 Way](http://www.amazon.com/Rails-Edition-Addison-Wesley-Professional-Ruby/dp/0321944275)
+
+[The Well-Grounded Rubyist](http://www.amazon.com/Well-Grounded-Rubyist-David-Black/dp/1617291692/)
+
+[The Ruby Programming Language](http://www.amazon.com/Ruby-Programming-Language-David-Flanagan/dp/0596516177)
