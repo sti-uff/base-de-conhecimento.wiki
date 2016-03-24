@@ -14,3 +14,9 @@
 [The Single Responsibility Principle](https://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)
 
 # Livros e Artigos
+
+[Clean Code](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
+
+[Practical Object-Oriented Design in Ruby](http://www.poodr.com/book/)
+
+[The Rails 4 Way](http://www.amazon.com/Rails-Edition-Addison-Wesley-Professional-Ruby/dp/0321944275)
