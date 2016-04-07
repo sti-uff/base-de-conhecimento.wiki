@@ -6,6 +6,8 @@
 
 [Nothing is Something - Sandi Metz](https://www.youtube.com/watch?v=9lv2lBq6x4A)
 
+[How are Method Calls Formed? by Aaron Patterson](https://www.youtube.com/watch?v=b77V0rkr5rk)
+
 
 # Links
 
